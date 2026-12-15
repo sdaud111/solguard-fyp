@@ -1,0 +1,16 @@
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "tailwindcss";
+
+body {
+  font-family: "Plus Jakarta Sans Variable", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

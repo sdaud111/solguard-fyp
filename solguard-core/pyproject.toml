@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solguard-core"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2,<3", "click>=8", "rich>=13", "numpy>=1.24", "tqdm>=4"]
+
+[project.optional-dependencies]
+gnn = ["torch", "torch-geometric", "transformers", "scikit-learn"]
+
+[project.scripts]
+solguard = "solguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
